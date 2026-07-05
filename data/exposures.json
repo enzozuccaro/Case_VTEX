@@ -1,0 +1,68 @@
+{
+  "exposures": [
+    {
+      "id": 1,
+      "tipo": "payable",
+      "moeda": "USD",
+      "valor": 125000.0,
+      "vencimento": "2026-06-05",
+      "descricao": "AWS invoice"
+    },
+    {
+      "id": 2,
+      "tipo": "receivable",
+      "moeda": "EUR",
+      "valor": 98000.0,
+      "vencimento": "2026-06-08",
+      "descricao": "Marketplace settlement"
+    },
+    {
+      "id": 3,
+      "tipo": "payable",
+      "moeda": "GBP",
+      "valor": 45000.0,
+      "vencimento": "2026-06-12",
+      "descricao": "Vendor payment"
+    },
+    {
+      "id": 4,
+      "tipo": "intercompany",
+      "moeda": "USD",
+      "valor": 300000.0,
+      "vencimento": "2026-06-15",
+      "descricao": "Intercompany funding"
+    },
+    {
+      "id": 5,
+      "tipo": "receivable",
+      "moeda": "CAD",
+      "valor": 22000.0,
+      "vencimento": "2026-06-20",
+      "descricao": "Cross-border receivable"
+    },
+    {
+      "id": 6,
+      "tipo": "payable",
+      "moeda": "CHF",
+      "valor": 100000.0,
+      "vencimento": "2026-06-08",
+      "descricao": "payment"
+    },
+    {
+      "id": 7,
+      "tipo": "receivable",
+      "moeda": "ARS",
+      "valor": 10000000.0,
+      "vencimento": "2026-08-05",
+      "descricao": ""
+    },
+    {
+      "id": 8,
+      "tipo": "receivable",
+      "moeda": "USD",
+      "valor": 50000.0,
+      "vencimento": "2026-07-25",
+      "descricao": ""
+    }
+  ]
+}

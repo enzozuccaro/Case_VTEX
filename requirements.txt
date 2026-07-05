@@ -1,0 +1,18 @@
+# Dependências do projeto. Deliberadamente mínimas.
+#
+# requests: única dependência de runtime, para consumir as duas APIs HTTP.
+# pytest:   framework de testes (usado só em desenvolvimento).
+#
+# O CORE (fxcore) NÃO importa requests diretamente — ele fala com uma camada de
+# transporte. Por isso os testes rodam sem rede e sem precisar de requests.
+#
+# streamlit: interface gráfica (dashboard). É só a camada de apresentação —
+# chama o mesmo ConsolidationEngine do core. Traz pandas junto (tabelas).
+#
+# streamlit-desktop-app: abre o dashboard numa JANELA NATIVA (embedded, sem
+# navegador) via pywebview, e permite empacotar num .exe. Traz pywebview e
+# pyinstaller como dependências.
+requests>=2.31
+pytest>=8.0
+streamlit>=1.36
+streamlit-desktop-app>=0.3

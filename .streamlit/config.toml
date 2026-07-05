@@ -1,0 +1,10 @@
+# Tema VTEX para o Streamlit (tema inicial = escuro).
+# Rebel Pink (#F71963) é a cor oficial da marca. O seletor na barra lateral do
+# app alterna entre escuro e claro em tempo de execução.
+[theme]
+base = "dark"
+primaryColor = "#F71963"              # Rebel Pink (destaque)
+backgroundColor = "#12181F"           # Serious Black (aprox.)
+secondaryBackgroundColor = "#1C2530"  # superfícies (cartões, sidebar)
+textColor = "#F4F5F8"                 # White Ice
+font = "sans serif"

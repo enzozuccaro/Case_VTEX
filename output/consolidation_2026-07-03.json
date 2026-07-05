@@ -1,0 +1,298 @@
+{
+  "alerts": [],
+  "by_currency": [
+    {
+      "currency": "CAD",
+      "diff_abs": 396.0,
+      "diff_pct": 0.4944,
+      "total_brl_frankfurter": 80495.8,
+      "total_brl_ptax": 80099.8,
+      "total_original": 22000.0
+    },
+    {
+      "currency": "EUR",
+      "diff_abs": 5412.2,
+      "diff_pct": 0.5792,
+      "total_brl_frankfurter": 939878.8,
+      "total_brl_ptax": 934466.6,
+      "total_original": 158000.0
+    },
+    {
+      "currency": "GBP",
+      "diff_abs": 1404.0,
+      "diff_pct": 0.4516,
+      "total_brl_frankfurter": 312282.0,
+      "total_brl_ptax": 310878.0,
+      "total_original": 45000.0
+    },
+    {
+      "currency": "USD",
+      "diff_abs": 10502.5,
+      "diff_pct": 0.4778,
+      "total_brl_frankfurter": 2208385.0,
+      "total_brl_ptax": 2197882.5,
+      "total_original": 425000.0
+    }
+  ],
+  "by_type": [
+    {
+      "tipo": "payable",
+      "total_brl_frankfurter": 1318723.0,
+      "total_brl_ptax": 1312264.5
+    },
+    {
+      "tipo": "receivable",
+      "total_brl_frankfurter": 663458.6,
+      "total_brl_ptax": 659642.4
+    },
+    {
+      "tipo": "intercompany",
+      "total_brl_frankfurter": 1558860.0,
+      "total_brl_ptax": 1551420.0
+    }
+  ],
+  "exposures": [
+    {
+      "alerts": [],
+      "data_referencia": "2026-07-03",
+      "descricao": "AWS invoice",
+      "diff_abs": 3062.5,
+      "diff_pct": 0.4737,
+      "errors": [],
+      "frankfurter": {
+        "brl_value": 649525.0,
+        "bulletin": "ECB reference (16h CET)",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 5.1962,
+        "rate_type": "mid",
+        "requested_date": "2026-07-03",
+        "source": "frankfurter"
+      },
+      "id": 1,
+      "moeda": "USD",
+      "ptax": {
+        "brl_value": 646462.5,
+        "bulletin": "Fechamento PTAX",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 5.1717,
+        "rate_type": "venda",
+        "requested_date": "2026-07-03",
+        "source": "ptax"
+      },
+      "tipo": "payable",
+      "valor_original": 125000.0,
+      "vencimento": "2026-06-05"
+    },
+    {
+      "alerts": [],
+      "data_referencia": "2026-07-03",
+      "descricao": "Marketplace settlement",
+      "diff_abs": 3420.2,
+      "diff_pct": 0.5902,
+      "errors": [],
+      "frankfurter": {
+        "brl_value": 582962.8,
+        "bulletin": "ECB reference (16h CET)",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 5.9486,
+        "rate_type": "mid",
+        "requested_date": "2026-07-03",
+        "source": "frankfurter"
+      },
+      "id": 2,
+      "moeda": "EUR",
+      "ptax": {
+        "brl_value": 579542.6,
+        "bulletin": "Fechamento PTAX",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 5.9137,
+        "rate_type": "compra",
+        "requested_date": "2026-07-03",
+        "source": "ptax"
+      },
+      "tipo": "receivable",
+      "valor_original": 98000.0,
+      "vencimento": "2026-06-08"
+    },
+    {
+      "alerts": [],
+      "data_referencia": "2026-07-03",
+      "descricao": "Vendor payment",
+      "diff_abs": 1404.0,
+      "diff_pct": 0.4516,
+      "errors": [],
+      "frankfurter": {
+        "brl_value": 312282.0,
+        "bulletin": "ECB reference (16h CET)",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 6.9396,
+        "rate_type": "mid",
+        "requested_date": "2026-07-03",
+        "source": "frankfurter"
+      },
+      "id": 3,
+      "moeda": "GBP",
+      "ptax": {
+        "brl_value": 310878.0,
+        "bulletin": "Fechamento PTAX",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 6.9084,
+        "rate_type": "venda",
+        "requested_date": "2026-07-03",
+        "source": "ptax"
+      },
+      "tipo": "payable",
+      "valor_original": 45000.0,
+      "vencimento": "2026-06-12"
+    },
+    {
+      "alerts": [],
+      "data_referencia": "2026-07-03",
+      "descricao": "Intercompany funding",
+      "diff_abs": 7440.0,
+      "diff_pct": 0.4796,
+      "errors": [],
+      "frankfurter": {
+        "brl_value": 1558860.0,
+        "bulletin": "ECB reference (16h CET)",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 5.1962,
+        "rate_type": "mid",
+        "requested_date": "2026-07-03",
+        "source": "frankfurter"
+      },
+      "id": 4,
+      "moeda": "USD",
+      "ptax": {
+        "brl_value": 1551420.0,
+        "bulletin": "Fechamento PTAX",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 5.1714,
+        "rate_type": "mid",
+        "requested_date": "2026-07-03",
+        "source": "ptax"
+      },
+      "tipo": "intercompany",
+      "valor_original": 300000.0,
+      "vencimento": "2026-06-15"
+    },
+    {
+      "alerts": [],
+      "data_referencia": "2026-07-03",
+      "descricao": "Cross-border receivable",
+      "diff_abs": 396.0,
+      "diff_pct": 0.4944,
+      "errors": [],
+      "frankfurter": {
+        "brl_value": 80495.8,
+        "bulletin": "ECB reference (16h CET)",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 3.6589,
+        "rate_type": "mid",
+        "requested_date": "2026-07-03",
+        "source": "frankfurter"
+      },
+      "id": 5,
+      "moeda": "CAD",
+      "ptax": {
+        "brl_value": 80099.8,
+        "bulletin": "Fechamento PTAX",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 3.6409,
+        "rate_type": "compra",
+        "requested_date": "2026-07-03",
+        "source": "ptax"
+      },
+      "tipo": "receivable",
+      "valor_original": 22000.0,
+      "vencimento": "2026-06-20"
+    },
+    {
+      "alerts": [],
+      "data_referencia": "2026-07-03",
+      "descricao": "SaaS renewal (vence no sabado - testa fallback de data)",
+      "diff_abs": 1992.0,
+      "diff_pct": 0.5612,
+      "errors": [],
+      "frankfurter": {
+        "brl_value": 356916.0,
+        "bulletin": "ECB reference (16h CET)",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 5.9486,
+        "rate_type": "mid",
+        "requested_date": "2026-07-03",
+        "source": "frankfurter"
+      },
+      "id": 6,
+      "moeda": "EUR",
+      "ptax": {
+        "brl_value": 354924.0,
+        "bulletin": "Fechamento PTAX",
+        "effective_date": "2026-07-03",
+        "fallback_applied": false,
+        "rate": 5.9154,
+        "rate_type": "venda",
+        "requested_date": "2026-07-03",
+        "source": "ptax"
+      },
+      "tipo": "payable",
+      "valor_original": 60000.0,
+      "vencimento": "2026-06-06"
+    }
+  ],
+  "metadata": {
+    "config": {
+      "alert_abs_threshold": "10000",
+      "alert_pct_threshold": "1.5",
+      "http_retries": 3,
+      "http_timeout": 30.0,
+      "ptax_max_fallback_days": 7,
+      "rate_policy": {
+        "intercompany": "mid",
+        "payable": "venda",
+        "receivable": "compra"
+      }
+    },
+    "generated_at": "2026-07-04T12:41:07",
+    "mode": "data-fixa",
+    "reference_date": "2026-07-03"
+  },
+  "net_position": {
+    "net_brl_frankfurter": -655264.4,
+    "net_brl_ptax": -652622.1
+  },
+  "top_diffs": [
+    {
+      "descricao": "Intercompany funding",
+      "diff_abs": 7440.0,
+      "diff_pct": 0.4796,
+      "id": 4,
+      "moeda": "USD"
+    },
+    {
+      "descricao": "Marketplace settlement",
+      "diff_abs": 3420.2,
+      "diff_pct": 0.5902,
+      "id": 2,
+      "moeda": "EUR"
+    },
+    {
+      "descricao": "AWS invoice",
+      "diff_abs": 3062.5,
+      "diff_pct": 0.4737,
+      "id": 1,
+      "moeda": "USD"
+    }
+  ]
+}
